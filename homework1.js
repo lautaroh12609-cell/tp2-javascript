@@ -1,10 +1,9 @@
 // Nombre y Apellido: Lautaro Huarte
 // Curso: 6° Año
-// Grupo: No especificado
-// Taller de Programacion III
-// Departamento de Informatica - EEST n°1 - Raul Scalabrini Ortiz
+// Grupo: No existe
+// Taller de desarrollo de aplicaciones web estaticas
 
-// Trabajo Practico N°1
+// Trabajo Practico N°2
 // Variables y expresiones
 const nuevaString = "Hola, JavaScript";
 const nuevoNum = 42;
